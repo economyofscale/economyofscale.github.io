@@ -32,6 +32,7 @@
         <li><a href="#certifications">Certifications</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#blog">Blog</a></li>
+        <li><a href="#side-projects">Side Projects</a></li>
         <li><a class="nav__cta" href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -565,11 +566,31 @@
       </div>
     </section>
 
+    <!-- ============ SIDE PROJECTS ============ -->
+    <section class="section side-projects" id="side-projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">07</span>
+          <h2 class="section__title">Side Projects</h2>
+        </header>
+        <p class="side-projects__lede reveal">
+          Tools and experiments I build in my own time, all open source on
+          GitHub. Click a project for the details.
+        </p>
+        <div class="side-grid reveal" id="side-grid" data-reveal-delay="1">
+          <!-- cards rendered by js/side-projects.js -->
+        </div>
+        <p class="side-projects__all reveal" data-reveal-delay="2">
+          <a href="https://github.com/economyofscale" target="_blank" rel="noopener">See all repositories on GitHub ↗</a>
+        </p>
+      </div>
+    </section>
+
     <!-- ============ CONTACT ============ -->
     <section class="section contact" id="contact">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__index">07</span>
+          <span class="section__index">08</span>
           <h2 class="section__title">Contact</h2>
         </header>
         <p class="contact__lede reveal">
@@ -597,6 +618,14 @@
     </div>
   </footer>
 
+  <!-- ============ SIDE PROJECT DETAILS ============ -->
+  <div class="side-modal" id="side-modal" role="dialog" aria-modal="true" aria-labelledby="side-modal-title" hidden>
+    <div class="side-modal__panel">
+      <button class="side-modal__close" id="side-modal-close" type="button" aria-label="Close details">×</button>
+      <div id="side-modal-content"></div>
+    </div>
+  </div>
+
   <!-- ============ EASTER EGG: PONG ============ -->
   <div class="pong" id="pong-modal" role="dialog" aria-modal="true" aria-label="Pong" hidden>
     <div class="pong__panel">
@@ -623,6 +652,7 @@
 
   <script src="blog/posts.js"></script>
   <script src="js/blog.js"></script>
+  <script src="js/side-projects.js"></script>
   <script src="js/main.js"></script>
   <script src="js/pong.js" defer></script>
   <script src="js/gameboy.js" defer></script>
