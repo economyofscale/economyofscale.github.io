@@ -26,7 +26,7 @@ Hosted free on GitHub Pages. Static HTML/CSS/JS (no backend needed).
 ### 2. About
 > Leading finance transformation at the intersection of FP&A, OneStream EPM, and AI automation — 10+ years designing enterprise-wide planning frameworks that scale, reduce cycle times, and elevate decision-making for global organizations.
 >
-> I've partnered with senior finance leaders and CFOs at Migros, State of Geneva, Nokera, Montana Aerospace, Delivery Hero, Glovo, ABB, and DSM-Firmenich — consistently reducing budgeting cycles by 20–40%, automating 30–50% of manual reporting, and lifting forecasting accuracy by up to 15%.
+> I've partnered with senior finance leaders and CFOs at Migros, State of Geneva, Nokera, Delivery Hero, Glovo, ABB, and DSM-Firmenich — consistently reducing budgeting cycles by 20–40%, automating 30–50% of manual reporting, and lifting forecasting accuracy by up to 15%.
 >
 > I work across strategy, solution design, and hands-on implementation, bridging finance leadership goals and technical EPM execution — specializing in OneStream design, scenario modeling, KPI frameworks, and driver-based forecasting.
 >
@@ -37,7 +37,7 @@ Show top roles expanded, consider collapsing earliest 2 into a shorter "Earlier 
 
 **Managing Consultant** — CPM Partners · 10/2022–Present
 End-to-end OneStream EPM delivery for FP&A, consolidation, and strategic planning across
-multinational clients (DSM-Firmenich, Delivery Hero/Glovo/Talabat, Montana Aerospace, State of
+multinational clients (Bertelsmann, DSM-Firmenich, Delivery Hero incl. Glovo/Talabat, Nokera, State of
 Geneva, ABB). Leads consultant teams, advises CFOs and CEOs, and built an AI-supported
 onboarding/training program.
 
