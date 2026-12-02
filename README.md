@@ -1,6 +1,6 @@
 # Daniel Fixemer — Resume Website
 
-Personal resume and portfolio site for **Daniel Fixemer**, Managing EPM Consultant / AI Transformation Manager.
+Personal resume and portfolio site for **Daniel Fixemer**, Managing Consultant EPM / AI Transformation.
 
 **Live site:** [economyofscale.github.io](https://economyofscale.github.io)
 
