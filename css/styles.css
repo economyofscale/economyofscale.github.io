@@ -538,6 +538,19 @@ h1, h2, h3 {
   color: var(--ink-soft);
 }
 
+.education__award {
+  margin: 1rem 0 0;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--accent);
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+.education__award strong {
+  display: block;
+  font-weight: 600;
+  color: var(--ink);
+}
+
 @media (max-width: 47.99em) {
   .timeline__item {
     grid-template-columns: 1fr;
