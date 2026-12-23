@@ -539,14 +539,17 @@ h1, h2, h3 {
 }
 
 .education__award {
-  margin: 1rem 0 0;
+  margin: 0.9rem 0 0;
   padding-left: 0.9rem;
-  border-left: 2px solid var(--accent);
-  font-size: 0.9rem;
+  border-left: 1px solid var(--line);
+  font-size: 0.85rem;
   color: var(--ink-soft);
 }
 .education__award strong {
   display: block;
+  margin-bottom: 0.2em;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
   font-weight: 600;
   color: var(--ink);
 }
