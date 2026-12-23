@@ -560,6 +560,7 @@ h1, h2, h3 {
     gap: 0.35rem;
   }
   .education__grid { grid-template-columns: 1fr; }
+  .education__award br { display: none; }
 }
 
 /* ---------- Skills ---------- */
