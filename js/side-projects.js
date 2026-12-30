@@ -7,6 +7,36 @@
 
   var SIDE_PROJECTS = [
     {
+      id: "japanese-ocr-translator",
+      title: "Japanese OCR Translator",
+      kicker: "Python · OCR · Local LLM",
+      image: "assets/side-projects/japanese-ocr-translator.jpg",
+      imageAlt: "Japanese OCR Translator title screen: おはよう turns into “Good morning” above a lake at sunrise",
+      summary:
+        "Reads Japanese scans, photos and PDFs and translates them, " +
+        "entirely on your own computer.",
+      description: [
+        "Drop in a scan, photo or PDF and the app recognizes the printed " +
+        "Japanese, then puts the translation beside the original page. " +
+        "Numbered text blocks show which passages belong together.",
+        "Text recognition uses YomiToku by Kotaro Kinoshita, and a local language " +
+        "model running in Ollama does the translation, so your documents are " +
+        "never uploaded. For non-commercial use only (CC BY-NC-SA 4.0)."
+      ],
+      highlights: [
+        "Horizontal and vertical text, including tables, figures and reading order",
+        "Translates into English, German, French or Spanish",
+        "Adjusts the wording to the kind of text: business, legal, technical, menus, manga and more",
+        "Manga mode translates each speech bubble on its own, in reading order",
+        "Keeps text colors, bold and italic in the translation",
+        "Export to Markdown, HTML, JSON, CSV or searchable PDF"
+      ],
+      stack: ["Python", "YomiToku", "Ollama", "Qwen3", "OpenCV", "JavaScript"],
+      links: [
+        { label: "View on GitHub", href: "https://github.com/economyofscale/japanese-ocr-translator", primary: true }
+      ]
+    },
+    {
       id: "voice-time-log",
       title: "Voice Time Log",
       kicker: "JavaScript · Python · Speech-to-text",
