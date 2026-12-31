@@ -211,6 +211,14 @@ h1, h2, h3 {
   flex: none;
 }
 
+.hero__subtitle {
+  margin: -1.1rem 0 1.75rem;
+  color: var(--ink-soft);
+  font-size: clamp(0.9rem, 1.8vw, 1.05rem);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
 /* Dash draws in from the left once the eyebrow has revealed */
 .js .hero__eyebrow::before {
   transform: scaleX(0);
@@ -494,6 +502,15 @@ h1, h2, h3 {
   font-style: italic;
   color: var(--ink-soft);
 }
+
+.timeline__highlights {
+  margin: 0.75em 0 0;
+  padding-left: 1.1em;
+  max-width: 38em;
+  color: var(--ink-soft);
+}
+.timeline__highlights li + li { margin-top: 0.4em; }
+.timeline__highlights strong { color: var(--ink); font-weight: 600; }
 
 .timeline__desc {
   margin: 0;

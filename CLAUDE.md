@@ -20,7 +20,7 @@ Hosted free on GitHub Pages. Static HTML/CSS/JS (no backend needed).
 
 ### 1. Hero
 - Name: **Daniel Fixemer**
-- Title: **Managing Consultant EPM / AI Transformation**
+- Title: **Manager AI Transformation & Advisory**
 - Confident, short intro line (draw from About section below for tone).
 
 ### 2. About
