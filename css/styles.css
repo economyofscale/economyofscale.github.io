@@ -214,7 +214,7 @@ h1, h2, h3 {
 .hero__subtitle {
   margin: -1.1rem 0 1.75rem;
   color: var(--ink-soft);
-  font-size: clamp(0.9rem, 1.8vw, 1.05rem);
+  font-size: clamp(0.8rem, 1.5vw, 0.9rem);
   font-weight: 400;
   letter-spacing: 0.02em;
 }
@@ -503,10 +503,22 @@ h1, h2, h3 {
   color: var(--ink-soft);
 }
 
+.timeline__desc--previous { margin-top: 1.75em; }
+
+.timeline__highlights-title {
+  margin: 1em 0 0.4em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
 .timeline__highlights {
-  margin: 0.75em 0 0;
+  margin: 0;
   padding-left: 1.1em;
   max-width: 38em;
+  font-size: 0.9rem;
   color: var(--ink-soft);
 }
 .timeline__highlights li + li { margin-top: 0.4em; }
